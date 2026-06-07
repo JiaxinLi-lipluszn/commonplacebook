@@ -1,0 +1,12 @@
+[project]
+name = "commonplacebook"
+version = "0.1.0"
+description = "Claim-first governed collective commonplace book for CoEducation"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+commonplacebook = "commonplacebook.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
